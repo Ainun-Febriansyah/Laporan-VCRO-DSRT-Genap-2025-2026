@@ -1,0 +1,31 @@
+* NGSPICE file created from VCRO_layout.ext - technology: sky130A
+
+.subckt VCRO_layout vdd in GND out
+X0 vdd a_n1650_95# a_n1430_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X1 vdd a_n1650_95# a_n1175_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X2 a_n1125_n215# a_n1380_n215# a_n1175_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X3 a_n80_n225# a_n1490_n105# vdd vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X4 GND in a_n410_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X5 GND in a_n1430_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X6 GND in a_n1175_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X7 out a_n80_n225# vdd vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X8 a_n1650_95# a_n1650_95# vdd vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X9 a_n1380_n215# a_n1490_n105# a_n1430_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X10 a_n1490_n105# a_n615_n215# a_n410_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X11 a_n1125_n215# a_n1380_n215# a_n1175_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X12 out a_n80_n225# GND GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X13 a_n1490_n105# a_n615_n215# a_n410_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X14 vdd a_n1650_95# a_n410_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X15 GND in a_n920_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X16 GND in a_n665_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X17 a_n1650_95# in GND GND sky130_fd_pr__nfet_01v8 ad=0.3675 pd=2.8 as=0.3675 ps=2.8 w=1.05 l=0.15
+X18 a_n870_n215# a_n1125_n215# a_n920_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X19 a_n615_n215# a_n870_n215# a_n665_n370# GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X20 a_n870_n215# a_n1125_n215# a_n920_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X21 vdd a_n1650_95# a_n920_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X22 a_n615_n215# a_n870_n215# a_n665_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X23 vdd a_n1650_95# a_n665_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X24 a_n80_n225# a_n1490_n105# GND GND sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X25 a_n1380_n215# a_n1490_n105# a_n1430_n50# vdd sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+.ends
+
